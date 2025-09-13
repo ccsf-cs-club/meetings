@@ -6,6 +6,7 @@
 Each officer reports on training completion
 
 ### 2. Officer Reports
+- **Presidential Report (Sylvia):** Discussion with potter, status overview
 - **Treasurer (Gonzalo):** Hard packet submission status
 - **ICC Rep (Logan):** Minecraft battle bots progress
   - Update on Professor Persiko meeting
